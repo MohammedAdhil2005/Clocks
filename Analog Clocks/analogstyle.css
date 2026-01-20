@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Inspiration&family=Poppins:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fasthand&family=Inspiration&family=Poppins:wght@400;500;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins',sans-serif;
+}
+:root{
+    --theme-color:rgb(0, 0, 0);
+}
+body{
+   background-color: rgb(225, 96, 96);
+   background-size: cover;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.analog-clock{
+    width: 500px;
+    height: 500px;
+    background-color: rgb(255, 255, 255);
+    background-size: cover;
+    border-radius:50% ;
+    border: 30px ridge var(--theme-color);
+    position: relative;
+    
+}
+.analog-clock::before{
+    content: 'Mohammed Adhil';
+    color: var(--theme-color);
+    position: absolute;
+    left: 50%;
+    top: 30%;
+    font-size: 45px;
+    font-family: 'inspiration',sans-serif;
+    transform: translate(-50%,-50%);
+}
+
+.analog-clock::after{
+    content: '';
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background-color: var(--theme-color);
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.number{
+    --rotate:0;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    color: bla;
+    font-size: 25px;
+    font-weight: 200;
+    transform: rotate(var(--rotate));
+
+}
+.number-1{--rotate:30deg;}
+.number-2{--rotate:60deg;}
+.number-3{--rotate:90deg;}
+.number-4{--rotate:120deg;}
+.number-5{--rotate:150deg;}
+.number-6{--rotate:180deg;}
+.number-7{--rotate:210deg;}
+.number-8{--rotate:240deg;}
+.number-9{--rotate:270deg;}
+.number-10{--rotate:300deg;}
+.number-11{--rotate:330deg;}
+
+.line{
+    --rotate:0;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    color: rgb(255, 0, 0);
+    font-size: 20px;
+    transform: rotate(var(--rotate));
+}
+.line-1{--rotate:6deg;}
+.line-2{--rotate:12deg;}
+.line-3{--rotate:18deg;}
+.line-4{--rotate:24deg;}
+
+.line-6{--rotate:36deg;}
+.line-7{--rotate:42deg;}
+.line-8{--rotate:48deg;}
+.line-9{--rotate:54deg;}
+
+.line-11{--rotate:66deg;}
+.line-12{--rotate:72deg;}
+.line-13{--rotate:78deg;}
+.line-14{--rotate:84deg;}
+
+.line-16{--rotate:96deg;}
+.line-17{--rotate:102deg;}
+.line-18{--rotate:108deg;}
+.line-19{--rotate:114deg;}
+
+.line-21{--rotate:126deg;}
+.line-22{--rotate:132deg;}
+.line-23{--rotate:138deg;}
+.line-24{--rotate:144deg;}
+
+.line-26{--rotate:156deg;}
+.line-27{--rotate:162deg;}
+.line-28{--rotate:168deg;}
+.line-29{--rotate:174deg;}
+
+.line-31{--rotate:186deg;}
+.line-32{--rotate:192deg;}
+.line-33{--rotate:198deg;}
+.line-34{--rotate:204eg;}
+
+.line-36{--rotate:216deg;}
+.line-37{--rotate:222deg;}
+.line-38{--rotate:228deg;}
+.line-39{--rotate:234deg;}
+
+.line-41{--rotate:246deg;}
+.line-42{--rotate:252deg;}
+.line-43{--rotate:258deg;}
+.line-44{--rotate:264deg;}
+
+.line-46{--rotate:276deg;}
+.line-47{--rotate:282deg;}
+.line-48{--rotate:288deg;}
+.line-49{--rotate:294deg;}
+
+.line-51{--rotate:306deg;}
+.line-52{--rotate:312deg;}
+.line-53{--rotate:318deg;}
+.line-54{--rotate:324deg;}
+
+.line-56{--rotate:336deg;}
+.line-57{--rotate:342deg;}
+.line-58{--rotate:348deg;}
+.line-59{--rotate:354deg;}
+
+.needle{
+    --rotation:0;
+    position: absolute;
+    bottom: 50%;
+    left: 50%;
+    height: 40%;
+    transform-origin: bottom;
+    transform: translateX(-50%) rotate(calc(var(--rotation)*1deg));
+    z-index: 8;
+    border: 2px solid var(--rotate);
+    border-top-left-radius: 50%;
+    border-top-right-radius: 50%;
+}
+
+.sec{
+    width: 3px;
+    background-color: rgb(255, 0, 0);
+    height: 40%;
+}
+
+
+.min{
+    width: 7px;
+    background-color: var(--theme-color);
+    height: 35%;
+}
+
+
+.hrs{
+    width: 10px;
+    background-color: var(--theme-color);
+    height: 25%;
+
+}
+
+      
+
